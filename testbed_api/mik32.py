@@ -6,9 +6,8 @@ import subprocess
 logger = logging.getLogger('testbed')
 
 FILE_PATH = os.path.dirname(__file__)
-PIO_PROJECT_PATH = os.path.join(FILE_PATH, 'platformio_project')
-SOFTWARE_SOURCE_PATH = os.path.join(PIO_PROJECT_PATH, "src/software.c")
-SOFTWARE_BINARY_PATH = os.path.join(PIO_PROJECT_PATH, ".pio/build/mik32v0/firmware.hex")
+PIO_PROJECT_PATH = os.path.join(FILE_PATH, '..')
+SOFTWARE_SOURCE_PATH = os.path.join(PIO_PROJECT_PATH, "platformio_project/src/software.c")
 
 
 class TestbedError(Exception):
