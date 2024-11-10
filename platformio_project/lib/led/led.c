@@ -5,6 +5,7 @@
 
 void LED_Init()
 {
+    __HAL_PCC_GPIO_0_CLK_ENABLE();
     __HAL_PCC_GPIO_1_CLK_ENABLE();
     __HAL_PCC_GPIO_2_CLK_ENABLE();
 
@@ -12,12 +13,22 @@ void LED_Init()
 
     GPIO_InitStruct.Mode = HAL_GPIO_MODE_GPIO_OUTPUT;
     GPIO_InitStruct.Pull = HAL_GPIO_PULL_NONE;
+    GPIO_InitStruct.Pin  = GPIO_PIN_0  | GPIO_PIN_8  | GPIO_PIN_9  | GPIO_PIN_10 |
+                           GPIO_PIN_14;
+
+    HAL_GPIO_Init(GPIO_0, &GPIO_InitStruct);
+
     GPIO_InitStruct.Pin  = GPIO_PIN_0  | GPIO_PIN_1  | GPIO_PIN_2  | GPIO_PIN_3  |
                            GPIO_PIN_4  | GPIO_PIN_5  | GPIO_PIN_6  | GPIO_PIN_7  |
                            GPIO_PIN_8  | GPIO_PIN_9  | GPIO_PIN_10 | GPIO_PIN_11 |
-                           GPIO_PIN_12 | GPIO_PIN_13 | GPIO_PIN_14 | GPIO_PIN_15;
+                           GPIO_PIN_14;
 
     HAL_GPIO_Init(GPIO_1, &GPIO_InitStruct);
+
+    GPIO_InitStruct.Pin  = GPIO_PIN_0  | GPIO_PIN_1  | GPIO_PIN_2  | GPIO_PIN_3  |
+                           GPIO_PIN_4  | GPIO_PIN_5  | GPIO_PIN_6  | GPIO_PIN_7;
+
+    HAL_GPIO_Init(GPIO_2, &GPIO_InitStruct);
 }
 
 

@@ -24,19 +24,19 @@
 #define RGB_1_B GPIO_PIN_2
 // Пины для дисплея
 // GPIO_0
-#define IND_E  GPIO_PIN_0
-#define IND_D  GPIO_PIN_15
-#define IND_P  GPIO_PIN_14
-#define IND_C  GPIO_PIN_13
-#define IND_G  GPIO_PIN_12
-#define IND_D4 GPIO_PIN_11
+#define IND_D1 GPIO_PIN_0
+#define IND_E  GPIO_PIN_14
+#define IND_D  GPIO_PIN_10
+#define IND_G  GPIO_PIN_9
+#define IND_D4 GPIO_PIN_8
 // GPIO_1
-#define IND_B  GPIO_PIN_15
-#define IND_D3 GPIO_PIN_9
-#define IND_D2 GPIO_PIN_8
-#define IND_F  GPIO_PIN_11
-#define IND_A  GPIO_PIN_10
-#define IND_D1 GPIO_PIN_14
+#define IND_B  GPIO_PIN_9
+#define IND_D3 GPIO_PIN_8
+#define IND_D2 GPIO_PIN_11
+#define IND_F  GPIO_PIN_10
+#define IND_A  GPIO_PIN_14
+#define IND_P  GPIO_PIN_5
+#define IND_C  GPIO_PIN_7
 
 
 void LED_Init();
