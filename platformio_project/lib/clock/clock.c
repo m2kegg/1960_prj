@@ -1,5 +1,4 @@
 
-#include "mik32_hal_pcc.h"
 #include "clock.h"
 
 
