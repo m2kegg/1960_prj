@@ -55,10 +55,10 @@ void clearLEDs()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_P, GPIO_PIN_LOW);
 }
 
@@ -69,10 +69,10 @@ void zero()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_LOW);
 }
 
 
@@ -82,10 +82,10 @@ void one()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_LOW);
 }
 
 
@@ -95,10 +95,10 @@ void two()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_HIGH);
 }
 
 
@@ -108,10 +108,10 @@ void three()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_HIGH);
 }
 
 
@@ -121,10 +121,10 @@ void four()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_HIGH);
 }
 
 
@@ -134,10 +134,10 @@ void five()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_HIGH);
 }
 
 
@@ -147,10 +147,10 @@ void six()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_HIGH);
 }
 
 
@@ -160,10 +160,10 @@ void seven()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_LOW);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_LOW);
 }
 
 
@@ -173,10 +173,10 @@ void eight()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_HIGH);
 }
 
 
@@ -186,24 +186,24 @@ void nine()
     HAL_GPIO_WritePin(GPIO_1, IND_A, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_B, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_C, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_E, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_0, IND_D, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_E, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, IND_F, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_G, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_G, GPIO_PIN_HIGH);
 }
 
 
 // Включение разряда
 void pickDigit(uint16_t x)
 {
-    HAL_GPIO_WritePin(GPIO_1, IND_D1, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_D1, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_D2, GPIO_PIN_HIGH);
     HAL_GPIO_WritePin(GPIO_1, IND_D3, GPIO_PIN_HIGH);
-    HAL_GPIO_WritePin(GPIO_1, IND_D4, GPIO_PIN_HIGH);
+    HAL_GPIO_WritePin(GPIO_0, IND_D4, GPIO_PIN_HIGH);
 
     switch(x) {
         case 0:
-            HAL_GPIO_WritePin(GPIO_1, IND_D1, GPIO_PIN_LOW);
+            HAL_GPIO_WritePin(GPIO_0, IND_D1, GPIO_PIN_LOW);
             break;
         case 1:
             HAL_GPIO_WritePin(GPIO_1, IND_D2, GPIO_PIN_LOW);
@@ -212,7 +212,7 @@ void pickDigit(uint16_t x)
             HAL_GPIO_WritePin(GPIO_1, IND_D3, GPIO_PIN_LOW);
             break;
         default:
-            HAL_GPIO_WritePin(GPIO_1, IND_D4, GPIO_PIN_LOW);
+            HAL_GPIO_WritePin(GPIO_0, IND_D4, GPIO_PIN_LOW);
             break;
     }
 }
