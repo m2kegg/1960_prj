@@ -61,6 +61,31 @@ void showLED(uint8_t x)
         HAL_GPIO_WritePin(GPIO_1, LED_7, GPIO_PIN_HIGH);
 }
 
+
+void showRGB(uint8_t x)
+{
+    HAL_GPIO_WritePin(GPIO_2, RGB_0_R, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_2, RGB_0_G, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_2, RGB_0_B, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_2, RGB_1_R, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_2, RGB_1_G, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_2, RGB_1_B, GPIO_PIN_LOW);
+
+    if (x & 0x01)
+        HAL_GPIO_WritePin(GPIO_2, RGB_0_R, GPIO_PIN_HIGH);
+    if (x & 0x02)
+        HAL_GPIO_WritePin(GPIO_2, RGB_0_G, GPIO_PIN_HIGH);
+    if (x & 0x04)
+        HAL_GPIO_WritePin(GPIO_2, RGB_0_B, GPIO_PIN_HIGH);
+    if (x & 0x08)
+        HAL_GPIO_WritePin(GPIO_2, RGB_1_R, GPIO_PIN_HIGH);
+    if (x & 0x10)
+        HAL_GPIO_WritePin(GPIO_2, RGB_1_G, GPIO_PIN_HIGH);
+    if (x & 0x20)
+        HAL_GPIO_WritePin(GPIO_2, RGB_1_B, GPIO_PIN_HIGH);
+}
+
+
 // Очистка
 void clearLEDs()
 {
