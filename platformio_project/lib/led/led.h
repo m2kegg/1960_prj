@@ -40,7 +40,7 @@
 
 
 void LED_Init();
-void showLED(uint16_t x);
+void showLED(uint8_t x);
 void clearLEDs();
 void zero();
 void one();

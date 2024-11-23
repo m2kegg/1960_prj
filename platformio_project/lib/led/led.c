@@ -32,21 +32,33 @@ void LED_Init()
 }
 
 
-void showLED(uint16_t x)
+void showLED(uint8_t x)
 {
     HAL_GPIO_WritePin(GPIO_1, LED_0, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, LED_1, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, LED_2, GPIO_PIN_LOW);
     HAL_GPIO_WritePin(GPIO_1, LED_3, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_2, LED_4, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_2, LED_5, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_1, LED_6, GPIO_PIN_LOW);
+    HAL_GPIO_WritePin(GPIO_1, LED_7, GPIO_PIN_LOW);
 
-    if (x & 1)
+    if (x & 0x01)
         HAL_GPIO_WritePin(GPIO_1, LED_0, GPIO_PIN_HIGH);
-    if (x & 2)
+    if (x & 0x02)
         HAL_GPIO_WritePin(GPIO_1, LED_1, GPIO_PIN_HIGH);
-    if (x & 4)
+    if (x & 0x04)
         HAL_GPIO_WritePin(GPIO_1, LED_2, GPIO_PIN_HIGH);
-    if (x & 8)
+    if (x & 0x08)
         HAL_GPIO_WritePin(GPIO_1, LED_3, GPIO_PIN_HIGH);
+    if (x & 0x10)
+        HAL_GPIO_WritePin(GPIO_2, LED_4, GPIO_PIN_HIGH);
+    if (x & 0x20)
+        HAL_GPIO_WritePin(GPIO_2, LED_5, GPIO_PIN_HIGH);
+    if (x & 0x40)
+        HAL_GPIO_WritePin(GPIO_1, LED_6, GPIO_PIN_HIGH);
+    if (x & 0x80)
+        HAL_GPIO_WritePin(GPIO_1, LED_7, GPIO_PIN_HIGH);
 }
 
 // Очистка
