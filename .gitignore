@@ -6,3 +6,4 @@ dump.rdb
 .venv/
 .vscode/
 logs
+software.c

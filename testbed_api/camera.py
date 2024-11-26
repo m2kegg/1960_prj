@@ -6,12 +6,18 @@ from django.http import StreamingHttpResponse
 class VideoCamera:
 
     def __init__(self, index: int = 0):
-        self._capture = cv2.VideoCapture(index)
+        # TODO: Исправить на нормальное подключение к камере
+        # self._capture = cv2.VideoCapture(index)
+        self._index = index
+        self._capture = None
 
     def __del__(self):
-        self._capture.release()
+        if self._capture is not None:
+            self._capture.release()
 
     def get_frame(self):
+        if self._capture is None:
+            self._capture = cv2.VideoCapture(self._index)
         success, image = self._capture.read()
         assert success
         retval, jpeg = cv2.imencode('.jpg', image)
