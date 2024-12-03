@@ -12,26 +12,30 @@ int main()
     Clock_Init();
     GPIO_Init();
     LED_Init();
-    Servo_Init();
+    // Servo_Init();
 
-    uint16_t t, n = 0;
+    uint16_t t, n;
+    uint8_t led, rgb;
+
+    t = 0x0000;
+    n = 0x0000;
+    led = 0x00;
+    rgb = 0x00;
 
     while (1)
     {
         // Считывание сигнала с GPIO
-        t = read_GPIO();
+        // t = read_GPIO();
 
         // Переключение светодиодов сдвигом
-        if (n % 5 == 0)
-            showLED(1);
-        else if (n % 5 == 1)
-            showLED(2);
-        else if (n % 5 == 2)
-            showLED(4);
-        else if (n % 5 == 3)
-            showLED(8);
-        else
-            showLED(16);
+        led = led << 1;
+        if (led == 0x00)
+            led = 0x01;
+        showLED(led);
+
+        // Цветные светодиоды
+        rgb++;
+        showRGB(rgb);
 
         // Ожидание тактов и вывод числа
         for (uint16_t i = 0; i < 100; i++)
@@ -39,7 +43,7 @@ int main()
             if (t == 0)
             {
                 // Установка угла сервопривода
-                setAngle((n * 60) % 181);
+                // setAngle((n * 60) % 181);
                 // Вывод числа на дисплей
                 int s = n % 10 + n % 10 * 10 + n % 10 * 100 + n % 10 * 1000;
                 showNumber(s);
@@ -47,7 +51,7 @@ int main()
             else
             {
                 // Установка угла сервопривода
-                setAngle(t);
+                // setAngle(t);
                 // Вывод числа на дисплей
                 showNumber(t);
             }
