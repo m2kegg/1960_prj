@@ -8,4 +8,4 @@ cd ~/amur-testbed
 . .venv/bin/activate
 
 # запуск сервера
-python3 run.py —ip localhost:8080
+python3 run.py --ip localhost:8080
