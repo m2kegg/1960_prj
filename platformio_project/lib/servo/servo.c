@@ -16,7 +16,7 @@ void Servo_Init()
 {
     __HAL_PCC_GPIO_0_CLK_ENABLE();
 
-    htimer16.Instance = TIMER16_1;
+    htimer16.Instance = TIMER16_0;
 
     htimer16.Clock.Source = TIMER16_SOURCE_INTERNAL_SYSTEM;
     htimer16.CountMode = TIMER16_COUNTMODE_INTERNAL;
